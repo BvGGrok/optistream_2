@@ -1,0 +1,41 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Go / Windows binaries
+*.exe
+*.dll
+*.so
+*.dylib
+windows/release/
+windows/crosscheck_v2/
+windows/crosscheck_v2_safe/
+
+# Node
+node_modules/
+
+# Android / Gradle / Signing
+.gradle/
+build/
+**/build/
+android/local.properties
+android/releases/
+android/keystore/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
